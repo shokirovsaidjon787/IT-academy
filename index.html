@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Academy | Dasturlash kurslari</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">IT<span>Academy</span></h2>
+
+        <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#courses">Kurslar</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+
+        <a href="#courses" class="nav-btn">Boshlash</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="top-text">🚀 KELAJAGINGIZNI BUGUN BOSHLANG</p>
+
+        <h1>Dasturlashni biz bilan <span>o‘rganing!</span></h1>
+
+        <p class="description">
+            HTML, CSS va JavaScript orqali o‘z orzuyingizdagi
+            web-saytlarni yaratishni o‘rganing.
+        </p>
+
+        <a href="#courses" class="main-btn">Kurslarni ko‘rish →</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="code-box">
+            <p><span class="pink">const</span> future = {</p>
+            <p>&nbsp;&nbsp;skill: <span class="green">"Developer"</span>,</p>
+            <p>&nbsp;&nbsp;success: <span class="orange">true</span></p>
+            <p>};</p>
+            <br>
+            <p class="green">// Your future starts here!</p>
+        </div>
+    </div>
+</section>
+
+<section class="courses" id="courses">
+    <p class="section-top">BIZNING KURSLAR</p>
+    <h2>O‘zingizga mos kursni tanlang</h2>
+    <p class="subtitle">Noldan boshlab professional darajagacha!</p>
+
+    <div class="course-container">
+
+        <div class="course-card html">
+            <div class="course-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Web-sahifalarning asosini yaratishni o‘rganing.</p>
+            <div class="level">Boshlang‘ich daraja</div>
+            <a href="#contact">Kursga yozilish →</a>
+        </div>
+
+        <div class="course-card css">
+            <div class="course-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Saytlarni chiroyli va zamonaviy bezashni o‘rganing.</p>
+            <div class="level">O‘rta daraja</div>
+            <a href="#contact">Kursga yozilish →</a>
+        </div>
+
+        <div class="course-card js">
+            <div class="course-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Saytga interaktivlik va jonlilik qo‘shishni o‘rganing.</p>
+            <div class="level">Yuqori daraja</div>
+            <a href="#contact">Kursga yozilish →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Nima uchun IT Academy?</h2>
+    <p>Biz bilan zamonaviy dasturlashni amaliy mashg‘ulotlar orqali o‘rganing.</p>
+
+    <div class="stats">
+        <div><h3>3+</h3><p>Dasturlash kurslari</p></div>
+        <div><h3>100%</h3><p>Amaliy ta'lim</p></div>
+        <div><h3>∞</h3><p>Imkoniyatlar</p></div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Kursga yoziling!</h2>
+    <p>Biz bilan bog‘laning va dasturlashni boshlang.</p>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Ismingiz" required>
+        <input type="tel" placeholder="Telefon raqamingiz" required>
+
+        <select required>
+            <option value="">Kursni tanlang</option>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+        </select>
+
+        <button type="submit">Yuborish</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <h2>IT<span>Academy</span></h2>
+    <p>© 2026 IT Academy. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
